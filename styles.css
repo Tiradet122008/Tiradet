@@ -1,0 +1,75 @@
+.body{
+    display: flex;
+
+}
+.banner{
+    width: 100%;
+}
+.body{
+    display: grid;
+    grid-template-columns: 25% 75%;
+}
+.html{
+    background-color: black;
+}
+.menu{
+    width: 220px;
+    background: linear-gradient(180deg, rgb(231, 240, 106), rgb(231, 240, 106));
+    color: rgb(85, 158, 223);
+    padding: 20px;
+    border-radius: 12px;
+    
+}
+.menu h3{
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 18px;
+}
+.menu ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.menu ul li{
+    margin: 12px 0;
+}
+.menu ul li a{
+    display: block;
+    padding: 10px 12px;
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+.menu ul li a:hover{
+    background:  rgb(231, 240, 106);
+    font-weight: bold;
+    border-left: 6px solid  rgb(231, 240, 106);
+    padding-left: 16px;
+}
+.menu ul li a.active{
+    background-color: rgb(231, 240, 106);
+    font-weight: bold;
+    border-left: 6px solid  rgb(231, 240, 106);
+    padding-left: ;
+}
+
+.content{
+    flex: 1;
+    background:  rgb(231, 240, 106);
+    color: black;
+    margin-left: 20px;
+    padding: 20px;
+    border-radius: 5px;
+}
+.content h2{
+    background:  rgb(231, 240, 106);
+    display: inline-block;
+    padding: 5px 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
